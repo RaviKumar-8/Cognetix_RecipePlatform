@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth-container" class="container">
+        <h1 class="logo">🍳 Recipe Master</h1>
+        
+        <div class="auth-box">
+            <h2 id="auth-title">Login</h2>
+            <form id="authForm">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit" id="auth-btn">Login</button>
+            </form>
+            <p id="toggle-text">Don't have an account? <span id="toggle-auth">Register</span></p>
+            <p id="auth-error" class="error"></p>
+        </div>
+    </div>
+
+    <div id="app-container" class="container hidden">
+        <header>
+            <h1>Recipe Platform</h1>
+            <button id="logout-btn">Logout</button>
+        </header>
+
+        <div class="controls">
+            <input type="text" id="search-box" placeholder="Search recipes...">
+            <select id="category-filter">
+                <option value="All">All Categories</option>
+                <option value="Breakfast">Breakfast</option>
+                <option value="Lunch">Lunch</option>
+                <option value="Dinner">Dinner</option>
+                <option value="Dessert">Dessert</option>
+            </select>
+        </div>
+
+        <div class="form-container">
+            <h3>Add New Recipe</h3>
+            <form id="recipeForm">
+                <input type="text" id="title" placeholder="Recipe Title" required>
+                <input type="text" id="ingredients" placeholder="Ingredients" required>
+                <textarea id="instructions" placeholder="Instructions" required></textarea>
+                
+                <select id="category" required>
+                    <option value="" disabled selected>Select Category</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Dinner">Dinner</option>
+                    <option value="Dessert">Dessert</option>
+                </select>
+
+                <input type="file" id="image" accept="image/*" required>
+                <button type="submit">Add Recipe</button>
+            </form>
+        </div>
+
+        <div id="recipes-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
